@@ -36,3 +36,6 @@ desktop.ini
 .vscode/
 
 data/processed/chunks_*.jsonl
+
+data/index/
+*.npy
