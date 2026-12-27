@@ -1,0 +1,36 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables & API keys (penting buat nanti pakai LLM)
+.env
+.env.*
+
+# Vector DB, index, dan cache model (untuk tahap RAG nanti)
+chroma_db/
+faiss_index/
+*.faiss
+*.pkl
+.cache/
+models/
+
+# File PDF materi (opsional: sangat disarankan di-ignore karena ukurannya besar
+# dan hak cipta buku; hash SHA-256-nya sudah tercatat di pdf_sha256_v6.csv)
+data/pdf/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

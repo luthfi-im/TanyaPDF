@@ -1,0 +1,342 @@
+﻿ID,doc_id,cakupan,status,detail
+NLP-001,NLP_01,Dalam,OK,cocok 0.33
+NLP-002,NLP_01,Dalam,OK,cocok 0.29
+NLP-003,NLP_01,Dalam,OK_LEMAH,cocok 0.17 di hal. 4 (terbaik di dokumen; bahasa=Inggris)
+NLP-004,NLP_01,Dalam,PERIKSA,jawaban kurang ditemukan di hal. 5 (cocok 0.00)
+NLP-005,NLP_01,Dalam,OK_LEMAH,cocok 0.18 di hal. 5 (terbaik di dokumen; bahasa=Inggris)
+NLP-006,NLP_01,Dalam,LEWAT,jawaban terlalu pendek atau halaman kosong
+NLP-007,NLP_01,Dalam,OK,cocok 0.35
+NLP-008,NLP_01,Dalam,OK_LEMAH,cocok 0.19 di hal. 11 (terbaik di dokumen; bahasa=Inggris)
+NLP-009,NLP_01,Dalam,OK,cocok 0.50
+NLP-010,NLP_01,Dalam,OK,cocok 0.56
+NLP-011,NLP_01,Dalam,OK,cocok 0.29
+NLP-012,NLP_01,Dalam,PERIKSA,jawaban kurang ditemukan di hal. 18 (cocok 0.00)
+NLP-013,NLP_01,Luar,OK,tidak ada kata khas yang cocok
+NLP-014,NLP_01,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: DM_01[benchmark, dicapai]"
+NLP-015,NLP_02,Dalam,OK_LEMAH,cocok 0.18 di hal. 2 (terbaik di dokumen; bahasa=Inggris)
+NLP-016,NLP_02,Dalam,OK_LEMAH,cocok 0.08 di hal. 3 (terbaik di dokumen; bahasa=Inggris)
+NLP-017,NLP_02,Dalam,OK_LEMAH,cocok 0.11 di hal. 4 (terbaik di dokumen; bahasa=Inggris)
+NLP-018,NLP_02,Dalam,OK_LEMAH,cocok 0.12 di hal. 6 (terbaik di dokumen; bahasa=Inggris)
+NLP-019,NLP_02,Dalam,OK_LEMAH,cocok 0.11 di hal. 9 (terbaik di dokumen; bahasa=Inggris)
+NLP-020,NLP_02,Dalam,OK,cocok 0.50
+NLP-021,NLP_02,Dalam,OK_LEMAH,cocok 0.12 di hal. 14-15 (terbaik di dokumen; bahasa=Inggris)
+NLP-022,NLP_02,Luar,OK,tidak ada kata khas yang cocok
+NLP-023,NLP_03,Dalam,OK,cocok 0.39
+NLP-024,NLP_03,Dalam,OK_LEMAH,cocok 0.22 di hal. 4-5 (terbaik di dokumen; bahasa=Inggris)
+NLP-025,NLP_03,Dalam,PERIKSA,jawaban kurang ditemukan di hal. 7 (cocok 0.00)
+NLP-026,NLP_03,Dalam,OK,cocok 0.32
+NLP-027,NLP_03,Dalam,OK,cocok 0.27
+NLP-028,NLP_03,Dalam,OK,cocok 0.32
+NLP-029,NLP_03,Dalam,OK,cocok 0.32
+NLP-030,NLP_03,Dalam,OK,cocok 0.28
+NLP-031,NLP_03,Luar,OK,tidak ada kata khas yang cocok
+NLP-032,NLP_03,Luar,OK,tidak ada kata khas yang cocok
+NLP-033,NLP_04,Dalam,OK_LEMAH,cocok 0.22 di hal. 1 (terbaik di dokumen; bahasa=Inggris)
+NLP-034,NLP_04,Dalam,OK,cocok 0.56
+NLP-035,NLP_04,Dalam,OK_LEMAH,cocok 0.07 di hal. 6 (terbaik di dokumen; bahasa=Inggris)
+NLP-036,NLP_04,Dalam,OK_LEMAH,cocok 0.13 di hal. 9 (terbaik di dokumen; bahasa=Inggris)
+NLP-037,NLP_04,Dalam,OK,cocok 0.33
+NLP-038,NLP_04,Dalam,OK_LEMAH,cocok 0.20 di hal. 11 (terbaik di dokumen; bahasa=Inggris)
+NLP-039,NLP_04,Dalam,OK_LEMAH,cocok 0.06 di hal. 14 (terbaik di dokumen; bahasa=Inggris)
+NLP-040,NLP_04,Dalam,OK_LEMAH,cocok 0.22 di hal. 16 (terbaik di dokumen; bahasa=Inggris)
+NLP-041,NLP_04,Dalam,OK,cocok 0.33
+NLP-042,NLP_04,Dalam,OK,cocok 0.44
+NLP-043,NLP_04,Luar,PERIKSA_SENDIRI,kata khas ada di PDF sendiri: attention(hal. 18)
+NLP-044,NLP_04,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: DM_01[akurasi, analogi]"
+NLP-045,NLP_05,Dalam,OK,cocok 0.25
+NLP-046,NLP_05,Dalam,PERIKSA,rujukan hal. 3-4 cocok 0.27; hal. 21-22 cocok 0.47 (selisih +18)
+NLP-047,NLP_05,Dalam,OK,cocok 0.57
+NLP-048,NLP_05,Dalam,OK_LEMAH,cocok 0.21 di hal. 6 (terbaik di dokumen; bahasa=Inggris)
+NLP-049,NLP_05,Dalam,OK,cocok 0.26
+NLP-050,NLP_05,Dalam,OK,cocok 0.41
+NLP-051,NLP_05,Dalam,OK_LEMAH,cocok 0.17 di hal. 12 (terbaik di dokumen; bahasa=Inggris)
+NLP-052,NLP_05,Dalam,OK_LEMAH,cocok 0.18 di hal. 14 (terbaik di dokumen; bahasa=Inggris)
+NLP-053,NLP_05,Dalam,OK,cocok 0.33
+NLP-054,NLP_05,Dalam,OK,cocok 0.29
+NLP-055,NLP_05,Luar,OK,tidak ada kata khas yang cocok
+NLP-056,NLP_05,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: neighbor(hal. 16,21,24), nearest(hal. 16,21,24) | topik mirip ada di: NLP_04[nearest, neighbor]; DM_02[nearest, neighbor]; DM_03[nearest, neighbor]"
+NLP-057,NLP_06,Dalam,OK_LEMAH,cocok 0.08 di hal. 3 (terbaik di dokumen; bahasa=Inggris)
+NLP-058,NLP_06,Dalam,OK_LEMAH,cocok 0.06 di hal. 6 (terbaik di dokumen; bahasa=Inggris)
+NLP-059,NLP_06,Dalam,OK,cocok 0.35
+NLP-060,NLP_06,Dalam,OK,cocok 0.36
+NLP-061,NLP_06,Dalam,OK,cocok 0.43
+NLP-062,NLP_06,Dalam,OK,cocok 0.31
+NLP-063,NLP_06,Dalam,OK_LEMAH,cocok 0.22 di hal. 11-14 (terbaik di dokumen; bahasa=Inggris)
+NLP-064,NLP_06,Dalam,OK_LEMAH,cocok 0.16 di hal. 16-17 (terbaik di dokumen; bahasa=Inggris)
+NLP-065,NLP_06,Dalam,OK_LEMAH,cocok 0.22 di hal. 18 (terbaik di dokumen; bahasa=Inggris)
+NLP-066,NLP_06,Dalam,OK,cocok 0.44
+NLP-067,NLP_06,Luar,PERIKSA_SENDIRI,kata khas ada di PDF sendiri: behind(hal. 27)
+NLP-068,NLP_06,Luar,OK,tidak ada kata khas yang cocok
+NLP-069,NLP_07,Dalam,OK,cocok 0.96
+NLP-070,NLP_07,Dalam,OK,cocok 0.90
+NLP-071,NLP_07,Dalam,OK,cocok 1.00
+NLP-072,NLP_07,Dalam,OK,cocok 0.68
+NLP-073,NLP_07,Dalam,OK,cocok 1.00
+NLP-074,NLP_07,Dalam,OK,cocok 0.94
+NLP-075,NLP_07,Dalam,OK,cocok 0.74
+NLP-076,NLP_07,Dalam,OK,cocok 0.83
+NLP-077,NLP_07,Dalam,OK,cocok 0.83
+NLP-078,NLP_07,Dalam,OK,cocok 1.00
+NLP-079,NLP_07,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: DM_09[hidden, markov]; NLP_06[hidden, viterbi]"
+NLP-080,NLP_07,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: DM_03[feedback, reinforcement]"
+NLP-081,NLP_08,Dalam,OK,cocok 0.26
+NLP-082,NLP_08,Dalam,OK,cocok 0.29
+NLP-083,NLP_08,Dalam,PERIKSA,jawaban kurang ditemukan di hal. 4 (cocok 0.00)
+NLP-084,NLP_08,Dalam,OK_LEMAH,cocok 0.23 di hal. 5 (terbaik di dokumen; bahasa=Inggris)
+NLP-085,NLP_08,Dalam,OK_LEMAH,cocok 0.16 di hal. 5-6 (terbaik di dokumen; bahasa=Inggris)
+NLP-086,NLP_08,Dalam,OK_LEMAH,cocok 0.10 di hal. 7 (terbaik di dokumen; bahasa=Inggris)
+NLP-087,NLP_08,Dalam,OK_LEMAH,cocok 0.13 di hal. 8 (terbaik di dokumen; bahasa=Inggris)
+NLP-088,NLP_08,Dalam,OK,cocok 0.43
+NLP-089,NLP_08,Dalam,OK_LEMAH,cocok 0.24 di hal. 16-18 (terbaik di dokumen; bahasa=Inggris)
+NLP-090,NLP_08,Dalam,OK_LEMAH,cocok 0.09 di hal. 18-19 (terbaik di dokumen; bahasa=Inggris)
+NLP-091,NLP_08,Luar,OK,tidak ada kata khas yang cocok
+NLP-092,NLP_08,Luar,OK,tidak ada kata khas yang cocok
+NLP-093,NLP_09,Dalam,OK,cocok 0.67
+NLP-094,NLP_09,Dalam,OK,cocok 0.60
+NLP-095,NLP_09,Dalam,OK,cocok 1.00
+NLP-096,NLP_09,Dalam,OK,cocok 0.31
+NLP-097,NLP_09,Dalam,OK,cocok 0.40
+NLP-098,NLP_09,Dalam,OK,cocok 0.63
+NLP-099,NLP_09,Dalam,OK,cocok 0.71
+NLP-100,NLP_09,Dalam,OK,cocok 0.67
+NLP-101,NLP_09,Dalam,OK,cocok 0.74
+NLP-102,NLP_09,Dalam,OK,cocok 0.74
+NLP-103,NLP_09,Luar,OK,tidak ada kata khas yang cocok
+NLP-104,NLP_09,Luar,OK,tidak ada kata khas yang cocok
+NLP-105,NLP_10,Dalam,LEWAT,jawaban terlalu pendek atau halaman kosong
+NLP-106,NLP_10,Dalam,OK,cocok 0.79
+NLP-107,NLP_10,Dalam,OK,cocok 1.00
+NLP-108,NLP_10,Dalam,OK,cocok 0.80
+NLP-109,NLP_10,Dalam,OK,cocok 0.83
+NLP-110,NLP_10,Dalam,OK,cocok 1.00
+NLP-111,NLP_10,Dalam,OK,cocok 0.88
+NLP-112,NLP_10,Dalam,OK,cocok 0.71
+NLP-113,NLP_10,Dalam,OK,cocok 0.75
+NLP-114,NLP_10,Dalam,OK,cocok 0.92
+NLP-115,NLP_10,Luar,OK,tidak ada kata khas yang cocok
+NLP-116,NLP_10,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: stopword(hal. 7,8)"
+PW-001,PW_01,Dalam,LEWAT,jawaban terlalu pendek atau halaman kosong
+PW-002,PW_01,Dalam,OK,cocok 1.00
+PW-003,PW_01,Dalam,OK,cocok 1.00
+PW-004,PW_01,Dalam,LEWAT,jawaban terlalu pendek atau halaman kosong
+PW-005,PW_01,Dalam,OK,cocok 0.89
+PW-006,PW_01,Dalam,OK,cocok 0.90
+PW-007,PW_01,Dalam,OK,cocok 0.80
+PW-008,PW_01,Dalam,OK,cocok 0.90
+PW-009,PW_01,Dalam,OK,cocok 1.00
+PW-010,PW_01,Luar,OK,tidak ada kata khas yang cocok
+PW-011,PW_02,Dalam,OK,cocok 0.93
+PW-012,PW_02,Dalam,OK,cocok 1.00
+PW-013,PW_02,Dalam,OK,cocok 1.00
+PW-014,PW_02,Dalam,OK,cocok 1.00
+PW-015,PW_02,Dalam,OK,cocok 0.75
+PW-016,PW_02,Dalam,OK,cocok 0.86
+PW-017,PW_02,Dalam,LEWAT,jawaban terlalu pendek atau halaman kosong
+PW-018,PW_02,Dalam,OK,cocok 1.00
+PW-019,PW_02,Dalam,OK,cocok 0.44
+PW-020,PW_02,Luar,OK,tidak ada kata khas yang cocok
+PW-021,PW_03,Dalam,OK,cocok 0.94
+PW-022,PW_03,Dalam,LEWAT,jawaban terlalu pendek atau halaman kosong
+PW-023,PW_03,Dalam,OK,cocok 1.00
+PW-024,PW_03,Dalam,OK,cocok 1.00
+PW-025,PW_03,Dalam,OK,cocok 0.86
+PW-026,PW_03,Dalam,OK,cocok 1.00
+PW-027,PW_03,Dalam,OK,cocok 0.57
+PW-028,PW_03,Dalam,OK,cocok 0.75
+PW-029,PW_03,Dalam,OK,cocok 0.89
+PW-030,PW_03,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: layout(hal. 2) | topik mirip ada di: DM_01[layout, properti]; NLP_09[columns, layout, template]; DM_03[columns, layout]"
+PW-031,PW_04,Dalam,OK,cocok 0.83
+PW-032,PW_04,Dalam,OK,cocok 0.60
+PW-033,PW_04,Dalam,OK,cocok 0.50
+PW-034,PW_04,Dalam,OK,cocok 1.00
+PW-035,PW_04,Dalam,OK,cocok 1.00
+PW-036,PW_04,Dalam,OK,cocok 0.70
+PW-037,PW_04,Dalam,OK,cocok 0.83
+PW-038,PW_04,Dalam,OK,cocok 0.73
+PW-039,PW_04,Dalam,OK,cocok 0.64
+PW-040,PW_04,Luar,OK,tidak ada kata khas yang cocok
+PW-041,PW_05,Dalam,OK,cocok 1.00
+PW-042,PW_05,Dalam,OK,cocok 0.60
+PW-043,PW_05,Dalam,OK,cocok 0.80
+PW-044,PW_05,Dalam,OK,cocok 0.92
+PW-045,PW_05,Dalam,OK,cocok 1.00
+PW-046,PW_05,Dalam,OK,cocok 0.80
+PW-047,PW_05,Dalam,OK,cocok 0.40
+PW-048,PW_05,Dalam,OK,cocok 1.00
+PW-049,PW_05,Dalam,OK,cocok 0.75
+PW-050,PW_05,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: DM_02[klaster, mongodb, sharding]; DM_03[mongodb, sharding]"
+PW-051,PW_06,Dalam,OK,cocok 1.00
+PW-052,PW_06,Dalam,OK,cocok 1.00
+PW-053,PW_06,Dalam,OK,cocok 1.00
+PW-054,PW_06,Dalam,LEWAT,jawaban terlalu pendek atau halaman kosong
+PW-055,PW_06,Dalam,LEWAT,jawaban terlalu pendek atau halaman kosong
+PW-056,PW_06,Dalam,OK,cocok 0.91
+PW-057,PW_06,Dalam,OK,cocok 0.75
+PW-058,PW_06,Dalam,OK,cocok 1.00
+PW-059,PW_06,Dalam,LEWAT,jawaban terlalu pendek atau halaman kosong
+PW-060,PW_06,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: PW_10[laravel, relasi]"
+PW-061,PW_07,Dalam,OK,cocok 0.90
+PW-062,PW_07,Dalam,OK,cocok 1.00
+PW-063,PW_07,Dalam,OK,cocok 1.00
+PW-064,PW_07,Dalam,OK,cocok 0.75
+PW-065,PW_07,Dalam,OK,cocok 0.60
+PW-066,PW_07,Dalam,OK,cocok 0.79
+PW-067,PW_07,Dalam,OK,cocok 1.00
+PW-068,PW_07,Dalam,OK,cocok 0.90
+PW-069,PW_07,Dalam,OK,cocok 0.67
+PW-070,PW_07,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: mengimplementasikan(hal. 5,35) | topik mirip ada di: PW_10[mengimplementasikan, websocket]"
+PW-071,PW_08,Dalam,OK,cocok 0.75
+PW-072,PW_08,Dalam,OK,cocok 0.70
+PW-073,PW_08,Dalam,OK,cocok 1.00
+PW-074,PW_08,Dalam,OK,cocok 0.67
+PW-075,PW_08,Dalam,OK,cocok 1.00
+PW-076,PW_08,Dalam,LEWAT,jawaban terlalu pendek atau halaman kosong
+PW-077,PW_08,Dalam,LEWAT,jawaban terlalu pendek atau halaman kosong
+PW-078,PW_08,Dalam,LEWAT,jawaban terlalu pendek atau halaman kosong
+PW-079,PW_08,Dalam,LEWAT,jawaban terlalu pendek atau halaman kosong
+PW-080,PW_08,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: tokopedia(hal. 1,2) | topik mirip ada di: PW_10[biaya, resmi, tokopedia]; DM_02[biaya, resmi]; PW_01[kirim, tokopedia]"
+PW-081,PW_09,Dalam,OK,cocok 0.88
+PW-082,PW_09,Dalam,OK,cocok 0.71
+PW-083,PW_09,Dalam,OK,cocok 1.00
+PW-084,PW_09,Dalam,OK,cocok 0.67
+PW-085,PW_09,Dalam,OK,cocok 0.92
+PW-086,PW_09,Dalam,OK,cocok 1.00
+PW-087,PW_09,Dalam,OK,cocok 0.67
+PW-088,PW_09,Dalam,OK,cocok 0.75
+PW-089,PW_09,Dalam,OK,cocok 0.60
+PW-090,PW_09,Luar,OK,tidak ada kata khas yang cocok
+PW-091,PW_10,Dalam,OK,cocok 1.00
+PW-092,PW_10,Dalam,OK,cocok 1.00
+PW-093,PW_10,Dalam,OK,cocok 1.00
+PW-094,PW_10,Dalam,OK,cocok 1.00
+PW-095,PW_10,Dalam,OK,cocok 0.78
+PW-096,PW_10,Dalam,OK,cocok 0.92
+PW-097,PW_10,Dalam,OK,cocok 0.82
+PW-098,PW_10,Dalam,OK,cocok 1.00
+PW-099,PW_10,Dalam,OK,cocok 0.82
+PW-100,PW_10,Luar,OK,tidak ada kata khas yang cocok
+DM-001,DM_01,Dalam,OK,cocok 0.59
+DM-002,DM_01,Dalam,OK,cocok 0.85
+DM-003,DM_01,Dalam,OK,cocok 0.83
+DM-004,DM_01,Dalam,OK,cocok 0.85
+DM-005,DM_01,Dalam,OK,cocok 0.89
+DM-006,DM_01,Dalam,OK,cocok 0.85
+DM-007,DM_01,Dalam,OK,cocok 0.74
+DM-008,DM_01,Dalam,OK,cocok 0.85
+DM-009,DM_01,Dalam,OK,cocok 0.69
+DM-010,DM_01,Luar,PERIKSA_SENDIRI,kata khas ada di PDF sendiri: menempatkan(hal. 82)
+DM-011,DM_01,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: contohnya(hal. 29,41,71) | topik mirip ada di: NLP_09[banjir, contohnya]; DM_02[contohnya, peringatan]"
+DM-012,DM_01,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: contohnya(hal. 29,41,71), laporan(hal. 23,89,187) | topik mirip ada di: NLP_10[contohnya, laporan]; PW_10[contohnya, laporan]; DM_02[contohnya, laporan, memilah]; DM_10[contohnya, laporan]"
+DM-013,DM_02,Dalam,OK,cocok 0.93
+DM-014,DM_02,Dalam,OK,cocok 0.83
+DM-015,DM_02,Dalam,OK,cocok 0.58
+DM-016,DM_02,Dalam,OK,cocok 0.83
+DM-017,DM_02,Dalam,OK,cocok 0.92
+DM-018,DM_02,Dalam,OK,cocok 0.84
+DM-019,DM_02,Dalam,OK,cocok 0.88
+DM-020,DM_02,Dalam,OK,cocok 0.75
+DM-021,DM_02,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: mencegah(hal. 109,121,136)"
+DM-022,DM_02,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: mencegah(hal. 109,121,136)"
+DM-023,DM_02,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: bantuan(hal. 34,134), lembaga(hal. 101,102,104) | topik mirip ada di: PW_10[bantuan, lembaga]; DM_01[bantuan, lembaga]"
+DM-024,DM_03,Dalam,PERIKSA,jawaban kurang ditemukan di hal. 171-172 (cocok 0.00)
+DM-025,DM_03,Dalam,OK,cocok 0.43
+DM-026,DM_03,Dalam,OK_LEMAH,cocok 0.21 di hal. 159-162 (terbaik di dokumen; bahasa=Indonesia)
+DM-027,DM_03,Dalam,OK_LEMAH,cocok 0.04 di hal. 160 (terbaik di dokumen; bahasa=Indonesia)
+DM-028,DM_03,Dalam,OK,cocok 0.33
+DM-029,DM_03,Dalam,OK_LEMAH,cocok 0.11 di hal. 168-169 (terbaik di dokumen; bahasa=Indonesia)
+DM-030,DM_03,Dalam,OK_LEMAH,cocok 0.19 di hal. 173-174 (terbaik di dokumen; bahasa=Indonesia)
+DM-031,DM_03,Dalam,OK_LEMAH,cocok 0.11 di hal. 174-176 (terbaik di dokumen; bahasa=Indonesia)
+DM-032,DM_03,Dalam,OK_LEMAH,cocok 0.17 di hal. 246-247 (terbaik di dokumen; bahasa=Indonesia)
+DM-033,DM_03,Dalam,OK_LEMAH,cocok 0.17 di hal. 247-248 (terbaik di dokumen; bahasa=Indonesia)
+DM-034,DM_03,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: DM_01[analytics, gempa, penanganan]; DM_02[analytics, gempa, penanganan]"
+DM-035,DM_03,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: DM_01[analytics, makanan, mengurangi]; NLP_07[analytics, mengurangi]"
+DM-036,DM_03,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: DM_01[analytics, memanfaatkan, udara]; NLP_09[kualitas, memanfaatkan, pemerintah]; PW_10[kualitas, pemerintah]; DM_02[analytics, kualitas, pemerintah]; DM_08[kualitas, memanfaatkan]"
+DM-037,DM_03,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: DM_02[analytics, pengunjung, wisata]; DM_01[analytics, mengurangi, pengelola, pengunjung]; NLP_07[analytics, mengurangi]"
+DM-038,DM_03,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: NLP_09[ketersediaan, menjaga]; DM_02[analytics, darah, ketersediaan, menjaga]; DM_01[analytics, darah, menjaga]; NLP_07[analytics, menjaga]"
+DM-039,DM_03,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: NLP_07[analytics, menjaga, sosial]; NLP_09[lembaga, menjaga]; DM_01[analytics, lembaga, menjaga, sosial]; DM_02[analytics, lembaga, menjaga]; PW_10[lembaga, sosial]"
+DM-040,DM_04,Dalam,OK,cocok 0.88
+DM-041,DM_04,Dalam,OK,cocok 0.76
+DM-042,DM_04,Dalam,OK,cocok 0.55
+DM-043,DM_04,Dalam,OK,cocok 0.70
+DM-044,DM_04,Dalam,OK,cocok 0.76
+DM-045,DM_04,Dalam,OK,cocok 0.57
+DM-046,DM_04,Dalam,OK,cocok 0.67
+DM-047,DM_04,Dalam,OK,cocok 0.57
+DM-048,DM_04,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: trend(hal. 8,9) | topik mirip ada di: DM_02[penjualan, trend]"
+DM-049,DM_04,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: habis(hal. 9,10), permintaan(hal. 6,7) | topik mirip ada di: DM_01[apotek, dianggap, permintaan]; NLP_09[dianggap, permintaan]; DM_02[dianggap, permintaan]"
+DM-050,DM_04,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: meramal(hal. 13) | topik mirip ada di: DM_01[layak, square]"
+DM-051,DM_05,Dalam,OK_LEMAH,"cocok 0.24 di hal. 1,16 (terbaik di dokumen; bahasa=Indonesia)"
+DM-052,DM_05,Dalam,OK_LEMAH,"cocok 0.08 di hal. 1,20 (terbaik di dokumen; bahasa=Indonesia)"
+DM-053,DM_05,Dalam,OK_LEMAH,cocok 0.13 di hal. 1 (terbaik di dokumen; bahasa=Indonesia)
+DM-054,DM_05,Dalam,OK_LEMAH,cocok 0.05 di hal. 1 (terbaik di dokumen; bahasa=Indonesia)
+DM-055,DM_05,Dalam,OK_LEMAH,"cocok 0.06 di hal. 1,20 (terbaik di dokumen; bahasa=Indonesia)"
+DM-056,DM_05,Dalam,OK_LEMAH,"cocok 0.11 di hal. 2,20 (terbaik di dokumen; bahasa=Indonesia)"
+DM-057,DM_05,Dalam,OK_LEMAH,"cocok 0.09 di hal. 3,16-17,21 (terbaik di dokumen; bahasa=Indonesia)"
+DM-058,DM_05,Dalam,OK_LEMAH,cocok 0.08 di hal. 1-2 (terbaik di dokumen; bahasa=Indonesia)
+DM-059,DM_05,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: NLP_09[dihapus, meminta]; PW_05[dihapus, tahap]; DM_01[datanya, dihapus, diperhatikan]; DM_03[backup, destroy]; PW_10[datanya, diperhatikan, meminta, tahap]; DM_02[datanya, diperhatikan, salinan]; PW_01[datanya, pelanggan]; DM_04[datanya, pelanggan, tahap]; NLP_07[pelanggan, tahap]"
+DM-060,DM_05,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: NLP_07[cabang, pelanggan]; DM_01[aktif, cabang, datanya]; DM_02[aktif, cabang, datanya]; DM_06[aktif, cabang, pelanggan]; PW_01[aktif, datanya, pelanggan]; PW_07[aktif, digabung]; PW_10[aktif, datanya]; DM_10[aktif, pelanggan]; DM_04[datanya, pelanggan]"
+DM-061,DM_05,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: PW_01[diisi, pelanggan]"
+DM-062,DM_05,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: PW_10[tahap, tindakan]; DM_04[tahap, tindakan]"
+DM-063,DM_06,Dalam,PERIKSA,jawaban kurang ditemukan di hal. 3 (cocok 0.00)
+DM-064,DM_06,Dalam,OK,cocok 0.79
+DM-065,DM_07,Dalam,OK,cocok 0.52
+DM-066,DM_07,Dalam,OK,cocok 0.33
+DM-067,DM_08,Dalam,PERIKSA,rujukan hal. 9-11 cocok 0.20; hal. 19-21 cocok 0.35 (selisih +10)
+DM-068,DM_08,Dalam,OK,cocok 0.80
+DM-069,DM_07,Dalam,OK,cocok 0.50
+DM-070,DM_08,Dalam,OK,cocok 0.74
+DM-071,DM_07,Dalam,OK_LEMAH,cocok 0.12 di hal. 22-23 (terbaik di dokumen; bahasa=Indonesia)
+DM-072,DM_08,Dalam,OK,cocok 0.55
+DM-073,DM_06,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: pohon(hal. 8,10)"
+DM-074,DM_08,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: DM_01[berubah, datanya, dihapus, rumah]; PW_10[berubah, datanya, drastis, regresi]; DM_02[berubah, datanya, regresi, rumah]; DM_04[datanya, rumah]"
+DM-075,DM_07,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: DM_01[akurat, rumah]; DM_04[akurat, rumah]"
+DM-076,DM_09,Dalam,PERIKSA,jawaban kurang ditemukan di hal. 1 (cocok 0.00)
+DM-077,DM_09,Dalam,OK,cocok 0.35
+DM-078,DM_09,Dalam,OK_LEMAH,cocok 0.21 di hal. 10-11 (terbaik di dokumen; bahasa=Indonesia)
+DM-079,DM_09,Dalam,OK_LEMAH,cocok 0.23 di hal. 12-13 (terbaik di dokumen; bahasa=Indonesia)
+DM-080,DM_09,Dalam,OK_LEMAH,cocok 0.24 di hal. 10-12 (terbaik di dokumen; bahasa=Indonesia)
+DM-081,DM_09,Dalam,OK_LEMAH,cocok 0.18 di hal. 2 (terbaik di dokumen; bahasa=Indonesia)
+DM-082,DM_09,Dalam,OK,cocok 0.33
+DM-083,DM_09,Dalam,OK,cocok 0.28
+DM-084,DM_09,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: DM_01[saham, sentimen, simulasi]"
+DM-085,DM_09,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: NLP_07[jaringan, lambat]; NLP_09[jaringan, lambat]; PW_10[jaringan, lambat]; DM_01[jaringan, pembayaran, terhitung]; DM_02[jaringan, pembayaran]"
+DM-086,DM_09,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: NLP_09[banjir, hilang]"
+DM-087,DM_09,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: NLP_09[menerus, menjaga]; DM_01[menerus, menjaga, privasi]; DM_02[menerus, menjaga, wajah]"
+DM-088,DM_10,Dalam,OK,cocok 0.67
+DM-089,DM_10,Dalam,OK_LEMAH,cocok 0.24 di hal. 5 (terbaik di dokumen; bahasa=Indonesia)
+DM-090,DM_10,Dalam,OK,cocok 0.89
+DM-091,DM_10,Dalam,OK,cocok 0.54
+DM-092,DM_10,Dalam,OK,cocok 0.74
+DM-093,DM_10,Dalam,OK,cocok 0.80
+DM-094,DM_10,Dalam,OK,cocok 0.73
+DM-095,DM_10,Dalam,OK,cocok 0.50
+DM-096,DM_10,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: penjualan(hal. 21), alamat(hal. 7,21), pelanggan(hal. 6,7,21), laporan(hal. 13) | topik mirip ada di: PW_10[alamat, bandung, laporan, penjualan, tasikmalaya]; DM_02[bandung, laporan, penjualan]; DM_06[pelanggan, penjualan]; NLP_09[alamat, pindah]; PW_01[alamat, pelanggan, pindah]; NLP_10[alamat, bandung, laporan]; PW_07[bandung, laporan]; DM_01[bandung, laporan]"
+DM-097,DM_10,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: pelanggan(hal. 6,7,21) | topik mirip ada di: PW_01[pelanggan, tercatat]; PW_10[santoso, tercatat]; DM_01[santoso, tercatat]"
+DM-098,DM_10,Luar,OK,tidak ada kata khas yang cocok
+DM-099,DM_11,Dalam,OK,cocok 0.93
+DM-100,DM_11,Dalam,OK,cocok 0.95
+DM-101,DM_11,Dalam,OK,cocok 0.83
+DM-102,DM_11,Dalam,OK,cocok 0.92
+DM-103,DM_11,Dalam,OK,cocok 0.40
+DM-104,DM_11,Dalam,OK,cocok 0.94
+DM-105,DM_11,Dalam,OK,cocok 0.43
+DM-106,DM_11,Dalam,OK,cocok 0.71
+DM-107,DM_11,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: 0,028(hal. 23,24), 0,007(hal. 23,24) | topik mirip ada di: PW_01[membeli, peluang]"
+DM-108,DM_11,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: penghasilan(hal. 25), rupiah(hal. 26) | topik mirip ada di: DM_01[jutaan, rupiah]; PW_10[jutaan, penuh]; DM_02[jutaan, penuh]"
+DM-109,DM_11,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: pelanggan(hal. 25,26) | topik mirip ada di: DM_01[kelompoknya, klaster, terbentuk]; DM_02[kelompoknya, klaster, terbentuk]; DM_10[kelompoknya, pelanggan]"
+DM-110,DM_12,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: DM_01[pengeluaran, setia]; DM_02[menurut, pengeluaran]; DM_08[menurut, pengeluaran]; DM_11[menurut, pelanggan, pengeluaran, setia]"
+DM-111,DM_12,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: peluang(hal. 9) | topik mirip ada di: PW_01[calon, peluang]; DM_01[berusia, dihitung, peluang, pembeli]; DM_08[dihitung, peluang]"
+DM-112,DM_12,Dalam,OK,cocok 0.48
+DM-113,DM_12,Dalam,OK,cocok 0.54
+DM-114,DM_12,Dalam,OK_LEMAH,cocok 0.04 di hal. 6 (terbaik di dokumen; bahasa=Indonesia)
+DM-115,DM_12,Dalam,OK,cocok 0.50
+DM-116,DM_12,Dalam,OK,cocok 0.80
+DM-117,DM_12,Dalam,OK,cocok 0.55
+DM-118,DM_12,Dalam,OK_LEMAH,"cocok 0.06 di hal. 13,16 (terbaik di dokumen; bahasa=Indonesia)"
+DM-119,DM_12,Dalam,OK,cocok 0.89
+DM-120,DM_12,Dalam,OK,cocok 0.41
+DM-121,DM_12,Dalam,OK,cocok 0.50
+DM-122,DM_12,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: DM_08[grafik, makin, penjualan]; DM_02[grafik, kumulatif, penjualan]"
+DM-123,DM_12,Luar,PERIKSA_SENDIRI,kata khas ada di PDF sendiri: histogram(hal. 6)
+DM-124,DM_12,Luar,PERIKSA_SENDIRI,"kata khas ada di PDF sendiri: chart(hal. 5,25) | topik mirip ada di: DM_02[chart, saran]"
+DM-125,DM_12,Luar,ADA_DI_PDF_LAIN,"topik mirip ada di: PW_01[mengatasinya, transaksi]"

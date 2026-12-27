@@ -1,0 +1,33 @@
+﻿doc_id,unit_id,File,pdf,n_halaman_pdf,Matkul,Bahasa_dokumen,Split,n_qa,n_luar_cakupan
+NLP_01,NLP_01,1_NLP_SLP3_C02_en,nlp\1_NLP_SLP3_C02_en.pdf,36,NLP,Inggris,latih,14,2
+NLP_02,NLP_02,2_NLP_SLP3_C03_en,nlp\2_NLP_SLP3_C03_en.pdf,26,NLP,Inggris,uji,8,1
+NLP_03,NLP_03,3_NLP_SLP3_C04_en,nlp\3_NLP_SLP3_C04_en.pdf,37,NLP,Inggris,latih,10,2
+NLP_04,NLP_04,4_NLP_SLP3_C05_en,nlp\4_NLP_SLP3_C05_en.pdf,27,NLP,Inggris,latih,12,2
+NLP_05,NLP_05,5_NLP_SLP3_C11_en,nlp\5_NLP_SLP3_C11_en.pdf,25,NLP,Inggris,latih,12,2
+NLP_06,NLP_06,6_NLP_SLP3_C13_en,nlp\6_NLP_SLP3_C13_en.pdf,29,NLP,Inggris,latih,12,2
+NLP_07,NLP_07,7_NLP_IOAI_M5_id,nlp\7_NLP_IOAI_M5_id.pdf,53,NLP,Indonesia,latih,12,2
+NLP_08,NLP_08,8_NLP_SLP3_AppB_en,nlp\8_NLP_SLP3_AppB_en.pdf,23,NLP,Inggris,latih,12,2
+NLP_09,NLP_09,9_NLP_UAD_Praktikum_id,nlp\9_NLP_UAD_Praktikum_id.pdf,120,NLP,Indonesia,uji,12,2
+NLP_10,NLP_10,10_NLP_Latius_Preprocessing_id,nlp\10_NLP_Latius_Preprocessing_id.pdf,12,NLP,Indonesia,latih,12,2
+PW_01,PW_01,"Konsep Dasar Website, Istilah Internet, dan HTML","pw\Konsep Dasar Website, Istilah Internet, dan HTML.pdf",58,Pemrograman Web,Indonesia,latih,10,1
+PW_02,PW_02,Pengantar dan Perancangan Web Responsive dengan Media Query CSS,pw\Pengantar dan Perancangan Web Responsive dengan Media Query CSS.pdf,14,Pemrograman Web,Indonesia,latih,10,1
+PW_03,PW_03,"Pengenalan Internet, Sejarah HTML, dan Tag Pemformatan Dasar","pw\Pengenalan Internet, Sejarah HTML, dan Tag Pemformatan Dasar.pdf",4,Pemrograman Web,Indonesia,latih,10,1
+PW_04,PW_04,"Dasar Cascading Style Sheets (CSS): Sintaks, Selector, dan Properti Background",pw\Dasar Cascading Style Sheets (CSS).pdf,23,Pemrograman Web,Indonesia,latih,10,1
+PW_05,PW_05,"Pembuatan Database MySQL, Perintah Dasar SQL, dan Input Data dengan PHP","pw\Pembuatan Database MySQL, Perintah Dasar SQL, dan Input Data dengan PHP.pdf",18,Pemrograman Web,Indonesia,latih,10,1
+PW_06,PW_06,Menampilkan Data MySQL dengan PHP dan Format Angka,pw\Menampilkan Data MySQL dengan PHP dan Format Angka.pdf,6,Pemrograman Web,Indonesia,latih,10,1
+PW_07,PW_07,"Modul Web Programming 1: HTML, Dasar PHP, dan CRUD CodeIgniter","pw\Modul Web Programming 1_ HTML, Dasar PHP, dan CRUD CodeIgniter 3.pdf",65,Pemrograman Web,Indonesia,latih,10,1
+PW_08,PW_08,Membuat Katalog Toko Online Sederhana dengan PHP dan MySQL,pw\Membuat Katalog Toko Online Sederhana dengan PHP dan MySQL.pdf,12,Pemrograman Web,Indonesia,uji,10,1
+PW_09,PW_09,Modul Praktikum Dasar Pemrograman JavaScript pada HTML,pw\Modul Praktikum Dasar Pemrograman JavaScript pada HTML.pdf,62,Pemrograman Web,Indonesia,uji,10,1
+PW_10,PW_10,Pemrograman Web Framework dengan Node.js dan Express.js,pw\Pemrograman Web Framework dengan Node.js.pdf,180,Pemrograman Web,Indonesia,latih,10,1
+DM_01,DM_01,DATA MINING dan penerapan algoritma,dm\DATA MINING dan penerapan algoritma.pdf,218,Data Mining,Indonesia,latih,12,3
+DM_02,DM_02,PENERAPAN DATA Di berbagai bidang,dm\PENERAPAN DATA Di berbagai bidang.pdf,277,Data Mining,Indonesia,uji,11,3
+DM_03,DM_03,materi data analytics,dm\materi data analytics.pdf,451,Data Mining,Indonesia,latih,16,6
+DM_04,DM_04,metode data mining,dm\metode data mining.pdf,14,Data Mining,Indonesia,latih,11,3
+DM_05,DM_05,data life cicle,dm\data life cicle.pdf,22,Data Mining,Indonesia,latih,12,4
+DM_06,DM_G1,Prediksi,dm\Prediksi.pdf,11,Data Mining,Indonesia,uji,3,1
+DM_07,DM_G1,estimasi,dm\estimasi.pdf,31,Data Mining,Indonesia,uji,5,1
+DM_08,DM_G1,Regresi,dm\Regresi.pdf,31,Data Mining,Indonesia,uji,5,1
+DM_09,DM_09,mining data streams,dm\mining data streams.pdf,22,Data Mining,Indonesia,latih,12,4
+DM_10,DM_10,pemodelan dan kualitas data mining,dm\pemodelan dan kualitas data mining.pdf,29,Data Mining,Indonesia,latih,11,3
+DM_11,DM_11,inferensi,dm\inferensi.pdf,29,Data Mining,Indonesia,latih,11,3
+DM_12,DM_12,eksplorasi dan visualisasi data,dm\eksplorasi dan visualisasi data.pdf,26,Data Mining,Indonesia,latih,16,6

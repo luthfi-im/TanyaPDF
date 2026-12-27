@@ -1,0 +1,49 @@
+{
+  "versi_data": "v4",
+  "seed": 42,
+  "unit_split": "PDF atau grup PDF (unit_id)",
+  "grup": [
+    "estimasi,prediksi,regresi"
+  ],
+  "n_uji_unit_per_matkul": 2,
+  "n_baris": 341,
+  "n_pdf": 32,
+  "n_unit": 30,
+  "pdf_per_split": {
+    "latih": 24,
+    "uji": 8
+  },
+  "unit_per_split": {
+    "latih": 24,
+    "uji": 6
+  },
+  "unit_uji": [
+    "DM_02",
+    "DM_G1",
+    "NLP_02",
+    "NLP_09",
+    "PW_08",
+    "PW_09"
+  ],
+  "baris_per_split": {
+    "latih": 277,
+    "uji": 64
+  },
+  "luar_cakupan_per_matkul": {
+    "NLP": 19,
+    "Pemrograman Web": 10,
+    "Data Mining": 38
+  },
+  "perbaikan_otomatis": {
+    "nama_file_diperbaiki": "10 varian 'Modul Web Programming 1: HTML, Dasar PHP, dan CRUD CodeIgniter <angka>' digabung jadi 'Modul Web Programming 1: HTML, Dasar PHP, dan CRUD CodeIgniter'",
+    "oos_diganti_penolakan": 37,
+    "file_tanpa_pdf": [],
+    "pdf_tanpa_qa": []
+  },
+  "baris_perlu_diperbaiki_manual": 0,
+  "sha256_qa_clean": "7b7930d462081f918c17956da318bc231a4481b565fd6d6b1574c352537ae08a",
+  "versi": {
+    "python": "3.12.1",
+    "pandas": "3.1.2"
+  }
+}
