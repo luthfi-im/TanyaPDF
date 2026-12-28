@@ -1,0 +1,52 @@
+[
+    {
+        "doc_id": "sample_nlp_ir",
+        "title": "Information Retrieval & RAG (SLP3 Bab 11 - Inggris)",
+        "filename": "5_NLP_SLP3_C11_en.pdf",
+        "matkul": "NLP",
+        "language": "Inggris",
+        "suggested_questions": [
+            {
+                "label": "Dalam Cakupan (Lintas Bahasa)",
+                "question": "Apa perbedaan sparse retrieval dan dense retrieval?"
+            },
+            {
+                "label": "Luar Cakupan (Uji OOS)",
+                "question": "Apa itu algoritma HNSW untuk pencarian nearest neighbor?"
+            }
+        ]
+    },
+    {
+        "doc_id": "sample_nlp_preproc",
+        "title": "Pembelajaran Text Preprocessing berbasis Simulator",
+        "filename": "10_NLP_Latius_Preprocessing_id.pdf",
+        "matkul": "NLP",
+        "language": "Indonesia",
+        "suggested_questions": [
+            {
+                "label": "Dalam Cakupan",
+                "question": "Apa saja empat tahapan text preprocessing yang dijelaskan dalam dokumen?"
+            },
+            {
+                "label": "Luar Cakupan (Uji OOS)",
+                "question": "Bagaimana arsitektur model Transformer BERT digunakan pada simulator ini?"
+            }
+        ]
+    },
+    {
+        "doc_id": "sample_pw_modul1",
+        "title": "Modul Web Programming 1: HTML, Dasar PHP, dan CRUD CodeIgniter 3",
+        "filename": "Modul Web Programming 1_ HTML, Dasar PHP, dan CRUD CodeIgniter 3.pdf",
+        "matkul": "Pemrograman Web",
+        "language": "Indonesia",
+        "suggested_questions": []
+    },
+    {
+        "doc_id": "sample_dm_metode",
+        "title": "Metode Data Mining",
+        "filename": "metode data mining.pdf",
+        "matkul": "Data Mining",
+        "language": "Indonesia",
+        "suggested_questions": []
+    }
+]
