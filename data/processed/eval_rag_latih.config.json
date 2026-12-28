@@ -1,0 +1,35 @@
+{
+  "split": "latih",
+  "sample": 0,
+  "final": false,
+  "llm_model": "gemini-3.5-flash-lite",
+  "embed_model": "intfloat/multilingual-e5-small",
+  "method": "hybrid",
+  "top_k": 5,
+  "qa": "data/processed/qa_v6_clean.csv",
+  "sha256_qa": "85935ad09d8e7820d591476a8abf4f26161eac9e693dc63febfcb6fe3798e95d",
+  "chunks": "data/processed/chunks_v6_cs200.jsonl",
+  "sha256_chunks": "32785831ffb00abfa5ed1381cb16345e60619a51df13c767705b4122944e2534",
+  "prompt_sig": "29b89bf66ea61f0c",
+  "n_total": 277,
+  "confusion_oos": {
+    "TP_Luar_Tolak": 56,
+    "FN_Luar_Dijawab": 0,
+    "TN_Dalam_Dijawab": 208,
+    "FP_Dalam_SalahTolak": 13
+  },
+  "metrics": {
+    "scope_accuracy": 0.9531,
+    "oos_recall": 1.0,
+    "oos_precision": 0.8116,
+    "oos_f1": 0.896,
+    "in_scope_recall": 0.9412,
+    "retriever_hit5_dalam": 0.9638,
+    "citation_hit_all_dalam": 0.9231,
+    "citation_hit_answered": 0.9808,
+    "citation_prec_answered": 0.9167,
+    "semantic_sim_answered": 0.9419,
+    "token_f1_answered": 0.5329,
+    "mean_latency_s": 2.57
+  }
+}

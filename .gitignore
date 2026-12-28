@@ -39,3 +39,4 @@ data/processed/chunks_*.jsonl
 
 data/index/
 *.npy
+data/processed/*.jsonl

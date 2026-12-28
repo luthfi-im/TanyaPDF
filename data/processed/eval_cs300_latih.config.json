@@ -1,0 +1,12 @@
+{
+  "split": "latih",
+  "final": false,
+  "model": "intfloat/multilingual-e5-small",
+  "qa": "data/processed/qa_v6_clean.csv",
+  "sha256_qa": "85935ad09d8e7820d591476a8abf4f26161eac9e693dc63febfcb6fe3798e95d",
+  "chunks": "data\\processed\\chunks_v6_cs300.jsonl",
+  "sha256_chunks": "6aa6ece69c55b3b64fcd48d4000feb139da83c1ce5e3997059db898ca4833f11",
+  "n_chunks": 2572,
+  "n_pertanyaan": 277,
+  "n_dalam": 221
+}

@@ -1,0 +1,12 @@
+{
+  "split": "uji",
+  "final": true,
+  "model": "intfloat/multilingual-e5-small",
+  "qa": "data/processed/qa_v6_clean.csv",
+  "sha256_qa": "85935ad09d8e7820d591476a8abf4f26161eac9e693dc63febfcb6fe3798e95d",
+  "chunks": "data\\processed\\chunks_v6_cs200.jsonl",
+  "sha256_chunks": "32785831ffb00abfa5ed1381cb16345e60619a51df13c767705b4122944e2534",
+  "n_chunks": 3307,
+  "n_pertanyaan": 64,
+  "n_dalam": 53
+}
