@@ -441,6 +441,7 @@ def get_document_file(doc_id: str):
         path=entry.file_path,
         media_type="application/pdf",
         filename=entry.filename,
+        content_disposition_type="inline",
     )
 
 
